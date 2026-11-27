@@ -1,49 +1,36 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth dark">
+<html lang="en" class="scroll-smooth bg-black text-[#f5f5f7]">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Abhishek Mitra | Founder & AI Research Engineer</title>
-  <meta name="description" content="Portfolio of Abhishek Mitra - Founder, AI Research Engineer, IIT Jammu Scholar, ex-Bain & Co, Intel ISEF Finalist, Thiel Fellowship Semi-finalist. Building in Gaming x AI." />
-  
-  <!-- OpenGraph / Social Meta -->
-  <meta property="og:title" content="Abhishek Mitra | Founder & AI Research Engineer" />
-  <meta property="og:description" content="Building at the intersection of Gaming & AI. Ex-Bain & Co, IIT Jammu, Thiel Semi-finalist, Intel ISEF." />
-  <meta property="og:type" content="website" />
+  <title>Abhishek Mitra</title>
+  <meta name="description" content="Abhishek Mitra. Founder and AI Research Engineer. Building in gaming. Ex-Bain & Company, IIT Jammu, Thiel Fellowship Semi-finalist, Intel ISEF Finalist." />
 
-  <!-- Fonts: Space Grotesk + Inter + JetBrains Mono -->
+  <!-- Apple SF-style font stack & Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
-      darkMode: 'class',
       theme: {
         extend: {
           fontFamily: {
-            sans: ['Inter', 'sans-serif'],
-            display: ['Space Grotesk', 'sans-serif'],
-            mono: ['JetBrains Mono', 'monospace'],
+            sans: ['-apple-system', 'BlinkMacSystemFont', '"SF Pro Text"', '"SF Pro Display"', 'Inter', 'Helvetica Neue', 'sans-serif'],
+            mono: ['"SF Mono"', 'Menlo', 'Monaco', 'monospace'],
           },
           colors: {
-            brand: {
-              50: '#f0fdf4',
-              400: '#4ade80',
-              500: '#22c55e',
-              glow: '#10b981',
-            },
-            accent: {
-              purple: '#8b5cf6',
-              cyan: '#06b6d4',
-              amber: '#f59e0b',
+            apple: {
+              bg: '#000000',
+              card: '#161617',
+              hover: '#1d1d1f',
+              border: '#2c2c2e',
+              text: '#f5f5f7',
+              muted: '#86868b',
+              accent: '#2997ff',
             }
-          },
-          animation: {
-            'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-            'glow-spin': 'spin 12s linear infinite',
           }
         }
       }
@@ -53,708 +40,363 @@
   <!-- Lucide Icons -->
   <script src="https://unpkg.com/lucide@latest"></script>
 
-  <!-- Custom Styles -->
   <link rel="stylesheet" href="style.css" />
 </head>
-<body class="bg-[#07090e] text-slate-200 font-sans selection:bg-brand-500/30 selection:text-white relative min-h-screen overflow-x-hidden antialiased">
+<body class="bg-black text-[#f5f5f7] font-sans antialiased selection:bg-[#2c2c2e] selection:text-white min-h-screen">
 
-  <!-- Ambient Background Canvas / Glows -->
-  <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
-    <div class="absolute -top-40 left-1/2 -translate-x-1/2 w-[700px] h-[500px] bg-gradient-to-tr from-emerald-600/15 via-cyan-500/15 to-violet-600/10 rounded-full blur-[128px]"></div>
-    <div class="absolute top-[45%] -right-48 w-[500px] h-[500px] bg-violet-600/10 rounded-full blur-[140px]"></div>
-    <div class="absolute bottom-10 -left-48 w-[550px] h-[550px] bg-emerald-600/10 rounded-full blur-[150px]"></div>
-    <div class="noise-overlay"></div>
-  </div>
-
-  <!-- Toast Notification for Copy -->
-  <div id="toast" class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 flex items-center gap-3 bg-slate-900/90 text-white border border-emerald-500/40 px-5 py-3 rounded-xl shadow-2xl backdrop-blur-md">
-    <i data-lucide="check-circle" class="w-5 h-5 text-emerald-400"></i>
-    <span id="toast-message" class="text-sm font-medium">Copied to clipboard!</span>
-  </div>
-
-  <!-- Top Navigation Header -->
-  <header class="sticky top-0 z-40 backdrop-blur-xl bg-[#07090e]/80 border-b border-white/5 transition-all">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-      <a href="#" class="flex items-center gap-2 group">
-        <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-emerald-400 via-cyan-500 to-indigo-600 flex items-center justify-center font-display font-bold text-slate-950 text-base shadow-lg shadow-emerald-500/20 group-hover:scale-105 transition-transform">
-          AM
-        </div>
-        <div class="flex flex-col">
-          <span class="font-display font-bold text-sm tracking-tight text-white group-hover:text-emerald-400 transition-colors">Abhishek Mitra</span>
-          <span class="font-mono text-[10px] text-slate-400 tracking-wider uppercase">Founder · AI Engineer</span>
-        </div>
+  <!-- Minimal Apple-style Nav -->
+  <header class="sticky top-0 z-50 backdrop-blur-md bg-black/70 border-b border-[#2c2c2e]/60">
+    <div class="max-w-4xl mx-auto px-6 h-14 flex items-center justify-between">
+      <a href="#" class="text-sm font-semibold tracking-tight text-white hover:text-white/80 transition">
+        Abhishek Mitra
       </a>
 
-      <!-- Desktop Nav -->
-      <nav class="hidden md:flex items-center gap-1 bg-white/5 border border-white/10 p-1 rounded-full text-xs font-medium">
-        <a href="#achievements" class="px-3.5 py-1.5 rounded-full hover:text-white text-slate-300 hover:bg-white/5 transition">Honors & Impact</a>
-        <a href="#experience" class="px-3.5 py-1.5 rounded-full hover:text-white text-slate-300 hover:bg-white/5 transition">Experience</a>
-        <a href="#education" class="px-3.5 py-1.5 rounded-full hover:text-white text-slate-300 hover:bg-white/5 transition">Education</a>
-        <a href="#research" class="px-3.5 py-1.5 rounded-full hover:text-white text-slate-300 hover:bg-white/5 transition">Research & LLMs</a>
-        <a href="#contact" class="px-3.5 py-1.5 rounded-full hover:text-white text-slate-300 hover:bg-white/5 transition">Connect</a>
+      <nav class="flex items-center gap-6 text-xs text-[#86868b]">
+        <a href="#about" class="hover:text-white transition">About</a>
+        <a href="#experience" class="hover:text-white transition">Experience</a>
+        <a href="#honors" class="hover:text-white transition">Honors</a>
+        <a href="#education" class="hover:text-white transition">Education</a>
+        <a href="#contact" class="hover:text-white transition">Contact</a>
       </nav>
-
-      <!-- Action Button -->
-      <div class="flex items-center gap-3">
-        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-blue-600/10 text-blue-400 border border-blue-500/20 hover:bg-blue-600/20 text-xs font-semibold transition">
-          <i data-lucide="linkedin" class="w-3.5 h-3.5"></i>
-          <span>LinkedIn</span>
-        </a>
-        <a href="#contact" class="inline-flex items-center gap-2 px-4 py-1.5 rounded-lg bg-gradient-to-r from-emerald-500 to-cyan-500 hover:from-emerald-400 hover:to-cyan-400 text-slate-950 text-xs font-bold shadow-md shadow-emerald-500/20 hover:shadow-emerald-500/30 transition-all hover:scale-102">
-          <span>Let's Talk</span>
-          <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-        </a>
-      </div>
     </div>
   </header>
 
-  <main class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-24 space-y-28">
+  <main class="max-w-4xl mx-auto px-6 pt-16 pb-24 space-y-24">
 
     <!-- HERO SECTION -->
-    <section class="pt-6 sm:pt-12 text-center md:text-left">
-      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
-        <div class="md:col-span-8 space-y-6">
-          
-          <!-- Live Status Badge -->
-          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-mono tracking-wide shadow-sm">
-            <span class="relative flex h-2 w-2">
-              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-              <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
-            </span>
-            <span>BUILDING IN STEALTH &middot; GAMING x FRONTIER AI</span>
-          </div>
-
-          <!-- Main Title -->
-          <div class="space-y-3">
-            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold font-display tracking-tight text-white leading-[1.08]">
-              Abhishek <span class="bg-gradient-to-r from-emerald-400 via-cyan-400 to-indigo-400 bg-clip-text text-transparent">Mitra</span>
-            </h1>
-            <p class="text-xl sm:text-2xl font-medium text-slate-300 font-display">
-              Founder &middot; AI Research Engineer &middot; Builder
-            </p>
-          </div>
-
-          <!-- Bio Pitch -->
-          <p class="text-base sm:text-lg text-slate-400 max-w-2xl leading-relaxed">
-            Building next-generation intelligent systems at the intersection of <strong class="text-white font-semibold">gaming</strong> and <strong class="text-white font-semibold">autonomous AI</strong>. Ex-<strong class="text-emerald-300 font-semibold">Bain & Company</strong> Senior SWE, <strong class="text-emerald-300 font-semibold">Pegasystems</strong> NLP Scientist, <strong class="text-emerald-300 font-semibold">IIT Jammu</strong> AI/ML scholar, and Intel ISEF Finalist representing India.
-          </p>
-
-          <!-- Location & Seeking -->
-          <div class="flex flex-wrap items-center justify-center md:justify-start gap-3 text-xs font-mono text-slate-400">
-            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-md bg-white/5 border border-white/10">
-              <i data-lucide="map-pin" class="w-3.5 h-3.5 text-rose-400"></i>
-              Bengaluru, India
-            </span>
-            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-md bg-white/5 border border-white/10">
-              <i data-lucide="network" class="w-3.5 h-3.5 text-cyan-400"></i>
-              Open to high-caliber SWE / AI connects
-            </span>
-            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-md bg-white/5 border border-white/10">
-              <i data-lucide="users" class="w-3.5 h-3.5 text-indigo-400"></i>
-              500+ Industry Network
-            </span>
-          </div>
-
-          <!-- CTA Buttons -->
-          <div class="flex flex-wrap items-center justify-center md:justify-start gap-4 pt-2">
-            <a href="#contact" class="px-6 py-3 rounded-xl bg-white text-slate-950 font-bold text-sm hover:bg-slate-200 transition-all shadow-lg hover:shadow-white/10 flex items-center gap-2">
-              <i data-lucide="mail" class="w-4 h-4"></i>
-              Connect With Me
-            </a>
-            <a href="#achievements" class="px-6 py-3 rounded-xl bg-white/5 border border-white/10 hover:border-emerald-500/40 hover:bg-white/10 text-white font-semibold text-sm transition-all flex items-center gap-2">
-              <i data-lucide="award" class="w-4 h-4 text-emerald-400"></i>
-              Key Accolades
-            </a>
-            <button onclick="copyEmail('mitra.abhishek@example.com')" class="px-4 py-3 rounded-xl bg-white/5 border border-white/10 hover:bg-white/10 text-slate-300 text-sm font-mono flex items-center gap-2 group" title="Copy Contact Email">
-              <i data-lucide="copy" class="w-4 h-4 text-slate-400 group-hover:text-emerald-400 transition-colors"></i>
-              <span>Copy Email</span>
-            </button>
-          </div>
-
-        </div>
-
-        <!-- Hero Bento Highlights Card -->
-        <div class="md:col-span-4">
-          <div class="relative group rounded-3xl p-[1px] bg-gradient-to-b from-white/20 via-emerald-500/20 to-white/5 shadow-2xl">
-            <div class="rounded-3xl bg-[#0c1017] p-6 space-y-5 backdrop-blur-xl">
-              
-              <div class="flex items-center justify-between border-b border-white/10 pb-4">
-                <span class="text-xs font-mono tracking-widest uppercase text-emerald-400 font-semibold">Credibility Snapshot</span>
-                <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">Verified</span>
-              </div>
-
-              <!-- Top Highlights Badges -->
-              <div class="space-y-3.5 text-left">
-                <div class="flex items-start gap-3 p-2.5 rounded-xl bg-white/[0.03] border border-white/5 hover:border-emerald-500/30 transition">
-                  <div class="w-9 h-9 rounded-lg bg-amber-500/10 border border-amber-500/30 flex items-center justify-center shrink-0">
-                    <i data-lucide="flame" class="w-5 h-5 text-amber-400"></i>
-                  </div>
-                  <div>
-                    <h2 class="text-xs font-bold text-white uppercase tracking-wider">Thiel Fellowship</h2>
-                    <p class="text-xs text-slate-400">R2 Semi-finalist & Summit Invitee</p>
-                  </div>
-                </div>
-
-                <div class="flex items-start gap-3 p-2.5 rounded-xl bg-white/[0.03] border border-white/5 hover:border-emerald-500/30 transition">
-                  <div class="w-9 h-9 rounded-lg bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center shrink-0">
-                    <i data-lucide="globe" class="w-5 h-5 text-cyan-400"></i>
-                  </div>
-                  <div>
-                    <h2 class="text-xs font-bold text-white uppercase tracking-wider">Intel ISEF Finalist</h2>
-                    <p class="text-xs text-slate-400">Represented India &middot; Los Angeles</p>
-                  </div>
-                </div>
-
-                <div class="flex items-start gap-3 p-2.5 rounded-xl bg-white/[0.03] border border-white/5 hover:border-emerald-500/30 transition">
-                  <div class="w-9 h-9 rounded-lg bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center shrink-0">
-                    <i data-lucide="briefcase" class="w-5 h-5 text-emerald-400"></i>
-                  </div>
-                  <div>
-                    <h2 class="text-xs font-bold text-white uppercase tracking-wider">Bain & Company</h2>
-                    <p class="text-xs text-slate-400">Senior Software Engineer</p>
-                  </div>
-                </div>
-
-                <div class="flex items-start gap-3 p-2.5 rounded-xl bg-white/[0.03] border border-white/5 hover:border-emerald-500/30 transition">
-                  <div class="w-9 h-9 rounded-lg bg-purple-500/10 border border-purple-500/30 flex items-center justify-center shrink-0">
-                    <i data-lucide="graduation-cap" class="w-5 h-5 text-purple-400"></i>
-                  </div>
-                  <div>
-                    <h2 class="text-xs font-bold text-white uppercase tracking-wider">IIT Jammu M.Tech</h2>
-                    <p class="text-xs text-slate-400">Artificial Intelligence & ML</p>
-                  </div>
-                </div>
-              </div>
-
-              <div class="pt-2 border-t border-white/5 flex items-center justify-between text-xs font-mono text-slate-400">
-                <span>Status:</span>
-                <span class="text-white font-medium">Founder @ Stealth</span>
-              </div>
-
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- PROMINENT BRANDS & HONORS MARQUEE (BOLD EMPHASIS) -->
-    <section id="brands" class="border-y border-white/10 py-10 bg-white/[0.01]">
-      <div class="text-center mb-6">
-        <span class="text-xs font-mono uppercase tracking-[0.2em] text-slate-400">Trusted Pedigree & Institutional Recognitions</span>
-      </div>
-      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4 sm:gap-6 items-center">
-        <!-- Bain & Co -->
-        <div class="flex flex-col items-center justify-center p-4 rounded-xl bg-white/[0.02] border border-white/5 hover:border-red-500/40 hover:bg-white/[0.05] transition group">
-          <span class="text-base font-extrabold tracking-tight text-white group-hover:text-red-400 font-display">BAIN & COMPANY</span>
-          <span class="text-[10px] font-mono text-slate-400">Top-Tier Consulting</span>
-        </div>
-        <!-- IIT Jammu -->
-        <div class="flex flex-col items-center justify-center p-4 rounded-xl bg-white/[0.02] border border-white/5 hover:border-orange-500/40 hover:bg-white/[0.05] transition group">
-          <span class="text-base font-extrabold tracking-tight text-white group-hover:text-orange-400 font-display">IIT JAMMU</span>
-          <span class="text-[10px] font-mono text-slate-400">M.Tech AI & ML</span>
-        </div>
-        <!-- Intel ISEF -->
-        <div class="flex flex-col items-center justify-center p-4 rounded-xl bg-white/[0.02] border border-white/5 hover:border-blue-500/40 hover:bg-white/[0.05] transition group">
-          <span class="text-base font-extrabold tracking-tight text-white group-hover:text-blue-400 font-display">INTEL ISEF</span>
-          <span class="text-[10px] font-mono text-slate-400">Team India '14</span>
-        </div>
-        <!-- Thiel Foundation -->
-        <div class="flex flex-col items-center justify-center p-4 rounded-xl bg-white/[0.02] border border-white/5 hover:border-emerald-500/40 hover:bg-white/[0.05] transition group">
-          <span class="text-base font-extrabold tracking-tight text-white group-hover:text-emerald-400 font-display">THIEL FELLOW</span>
-          <span class="text-[10px] font-mono text-slate-400">Semi-Finalist & Summit</span>
-        </div>
-        <!-- Pegasystems -->
-        <div class="flex flex-col items-center justify-center p-4 rounded-xl bg-white/[0.02] border border-white/5 hover:border-cyan-500/40 hover:bg-white/[0.05] transition group">
-          <span class="text-base font-extrabold tracking-tight text-white group-hover:text-cyan-400 font-display">PEGASYSTEMS</span>
-          <span class="text-[10px] font-mono text-slate-400">NLP & AI Scientist</span>
-        </div>
-        <!-- DeepLearning.AI -->
-        <div class="flex flex-col items-center justify-center p-4 rounded-xl bg-white/[0.02] border border-white/5 hover:border-violet-500/40 hover:bg-white/[0.05] transition group">
-          <span class="text-base font-extrabold tracking-tight text-white group-hover:text-violet-400 font-display">DeepLearning.AI</span>
-          <span class="text-[10px] font-mono text-slate-400">LLM Specialization</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- KEY ACCOLADES & HONORS (BOLD EMPHASIS) -->
-    <section id="achievements" class="space-y-8">
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
-        <div>
-          <div class="inline-flex items-center gap-2 text-xs font-mono text-emerald-400 uppercase tracking-widest">
-            <i data-lucide="trophy" class="w-4 h-4"></i>
-            Elite Accolades
-          </div>
-          <h2 class="text-3xl sm:text-4xl font-extrabold font-display text-white mt-1">Honors & National Recognition</h2>
-        </div>
-        <p class="text-sm text-slate-400 max-w-md">
-          Proven history of breakthrough technical thinking and global representation early in career.
+    <section id="about" class="space-y-8 pt-6">
+      <div class="space-y-4">
+        <h1 class="text-4xl sm:text-6xl font-bold tracking-tight text-white leading-tight">
+          Abhishek Mitra
+        </h1>
+        <p class="text-xl sm:text-2xl text-[#86868b] font-normal leading-snug">
+          Founder and AI Research Engineer based in Bangalore.
         </p>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="space-y-4 text-base sm:text-lg text-[#86868b] leading-relaxed max-w-2xl font-normal">
+        <p>
+          Currently founding a stealth venture building in <span class="text-white font-medium">gaming</span>.
+        </p>
+        <p>
+          Previously a Senior Software Engineer at <span class="text-white font-semibold">Bain & Company</span>, NLP Data Scientist at <span class="text-white font-semibold">Pegasystems</span>, and pursuing AI/ML research at <span class="text-white font-semibold">IIT Jammu</span>.
+        </p>
+      </div>
+
+      <!-- Quick Action / Social Pills -->
+      <div class="flex flex-wrap gap-2.5 pt-2 text-xs">
+        <a href="mailto:abhishek@havengg.com" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-[#161617] hover:bg-[#1d1d1f] border border-[#2c2c2e] text-white transition">
+          <i data-lucide="mail" class="w-3.5 h-3.5 text-[#86868b]"></i>
+          <span>abhishek@havengg.com</span>
+        </a>
+        <a href="https://www.linkedin.com/in/abhishek-mitra-966006194/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-[#161617] hover:bg-[#1d1d1f] border border-[#2c2c2e] text-white transition">
+          <i data-lucide="linkedin" class="w-3.5 h-3.5 text-[#86868b]"></i>
+          <span>LinkedIn</span>
+        </a>
+        <a href="https://x.com/blingmitra" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-[#161617] hover:bg-[#1d1d1f] border border-[#2c2c2e] text-white transition">
+          <i data-lucide="twitter" class="w-3.5 h-3.5 text-[#86868b]"></i>
+          <span>X (@blingmitra)</span>
+        </a>
+        <a href="https://github.com/abhishmitra" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-[#161617] hover:bg-[#1d1d1f] border border-[#2c2c2e] text-white transition">
+          <i data-lucide="github" class="w-3.5 h-3.5 text-[#86868b]"></i>
+          <span>GitHub</span>
+        </a>
+        <a href="https://instagram.com/abhishmitra" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-[#161617] hover:bg-[#1d1d1f] border border-[#2c2c2e] text-white transition">
+          <i data-lucide="instagram" class="w-3.5 h-3.5 text-[#86868b]"></i>
+          <span>Instagram</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- KEY BRANDS / PRESTIGE STRIP -->
+    <section class="border-y border-[#2c2c2e] py-6">
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-6 text-center">
+        <div>
+          <div class="text-sm font-semibold text-white tracking-tight">Bain & Company</div>
+          <div class="text-[11px] text-[#86868b] mt-0.5">Software Engineering</div>
+        </div>
+        <div>
+          <div class="text-sm font-semibold text-white tracking-tight">IIT Jammu</div>
+          <div class="text-[11px] text-[#86868b] mt-0.5">M.Tech AI / ML</div>
+        </div>
+        <div>
+          <div class="text-sm font-semibold text-white tracking-tight">Thiel Foundation</div>
+          <div class="text-[11px] text-[#86868b] mt-0.5">Fellowship R2 & Summit</div>
+        </div>
+        <div>
+          <div class="text-sm font-semibold text-white tracking-tight">Intel ISEF</div>
+          <div class="text-[11px] text-[#86868b] mt-0.5">Finalist &middot; Team India</div>
+        </div>
+        <div>
+          <div class="text-sm font-semibold text-white tracking-tight">Pegasystems</div>
+          <div class="text-[11px] text-[#86868b] mt-0.5">NLP & AI</div>
+        </div>
+        <div>
+          <div class="text-sm font-semibold text-white tracking-tight">DeepLearning.AI</div>
+          <div class="text-[11px] text-[#86868b] mt-0.5">LLM Pre & Post-training</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HONORS & AWARDS -->
+    <section id="honors" class="space-y-6">
+      <h2 class="text-xs font-semibold uppercase tracking-wider text-[#86868b]">
+        Honors & Recognition
+      </h2>
+
+      <div class="divide-y divide-[#2c2c2e] border-y border-[#2c2c2e]">
         
-        <!-- Thiel Fellowship -->
-        <div class="group relative rounded-2xl p-[1px] bg-gradient-to-b from-amber-500/40 via-white/5 to-white/5 hover:from-amber-400 hover:to-amber-600/40 transition-all duration-300">
-          <div class="rounded-2xl bg-[#0c1017] p-7 h-full flex flex-col justify-between space-y-6">
-            <div class="space-y-4">
-              <div class="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center">
-                <i data-lucide="sparkles" class="w-6 h-6 text-amber-400"></i>
-              </div>
-              <div>
-                <span class="text-xs font-mono text-amber-400 font-semibold uppercase tracking-wider">The Thiel Foundation</span>
-                <h3 class="text-xl font-bold font-display text-white mt-1">Thiel Fellowship R2 Semi-finalist & Summit Invitee</h3>
-                <span class="inline-block mt-2 font-mono text-xs text-slate-400">2015 &middot; Silicon Valley</span>
-              </div>
-              <p class="text-sm text-slate-300 leading-relaxed">
-                Selected among the world’s top young technical builders under 22 for Peter Thiel's flagship program, invited to attend the prestigious Thiel Summit.
-              </p>
+        <div class="py-5 flex flex-col sm:flex-row sm:items-baseline justify-between gap-2">
+          <div>
+            <div class="text-base font-semibold text-white">
+              <span class="text-white font-bold">Thiel Fellowship</span> — R2 Semi-finalist & Summit Invitee
             </div>
-            <div class="pt-4 border-t border-white/10 flex items-center gap-2 text-xs font-mono text-amber-400">
-              <i data-lucide="award" class="w-4 h-4"></i>
-              <span>Global Top Tier Talent</span>
+            <div class="text-sm text-[#86868b] mt-1">
+              Selected by The Thiel Foundation for technical builders and founders under 22.
             </div>
+          </div>
+          <div class="text-xs text-[#86868b] shrink-0 font-mono">
+            2015
           </div>
         </div>
 
-        <!-- Intel ISEF -->
-        <div class="group relative rounded-2xl p-[1px] bg-gradient-to-b from-cyan-500/40 via-white/5 to-white/5 hover:from-cyan-400 hover:to-cyan-600/40 transition-all duration-300">
-          <div class="rounded-2xl bg-[#0c1017] p-7 h-full flex flex-col justify-between space-y-6">
-            <div class="space-y-4">
-              <div class="w-12 h-12 rounded-xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center">
-                <i data-lucide="globe-2" class="w-6 h-6 text-cyan-400"></i>
-              </div>
-              <div>
-                <span class="text-xs font-mono text-cyan-400 font-semibold uppercase tracking-wider">Intel Corporation</span>
-                <h3 class="text-xl font-bold font-display text-white mt-1">Intel ISEF Finalist &middot; Team India</h3>
-                <span class="inline-block mt-2 font-mono text-xs text-slate-400">2014 &middot; Los Angeles, USA</span>
-              </div>
-              <p class="text-sm text-slate-300 leading-relaxed">
-                Represented India at the world’s largest international pre-college STEM competition (Intel International Science and Engineering Fair), competing among the globe's finest young innovators.
-              </p>
+        <div class="py-5 flex flex-col sm:flex-row sm:items-baseline justify-between gap-2">
+          <div>
+            <div class="text-base font-semibold text-white">
+              <span class="text-white font-bold">Intel ISEF</span> — Finalist (Represented Team India)
             </div>
-            <div class="pt-4 border-t border-white/10 flex items-center gap-2 text-xs font-mono text-cyan-400">
-              <i data-lucide="flag" class="w-4 h-4"></i>
-              <span>National Representative</span>
+            <div class="text-sm text-[#86868b] mt-1">
+              Represented India at the Intel International Science and Engineering Fair in Los Angeles.
             </div>
+          </div>
+          <div class="text-xs text-[#86868b] shrink-0 font-mono">
+            2014
           </div>
         </div>
 
-        <!-- AngelHack Winner -->
-        <div class="group relative rounded-2xl p-[1px] bg-gradient-to-b from-emerald-500/40 via-white/5 to-white/5 hover:from-emerald-400 hover:to-emerald-600/40 transition-all duration-300">
-          <div class="rounded-2xl bg-[#0c1017] p-7 h-full flex flex-col justify-between space-y-6">
-            <div class="space-y-4">
-              <div class="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center">
-                <i data-lucide="code-2" class="w-6 h-6 text-emerald-400"></i>
-              </div>
-              <div>
-                <span class="text-xs font-mono text-emerald-400 font-semibold uppercase tracking-wider">AngelHack Worldwide</span>
-                <h3 class="text-xl font-bold font-display text-white mt-1">AngelHack Winner &middot; Manipal</h3>
-                <span class="inline-block mt-2 font-mono text-xs text-slate-400">Apr 2017 &middot; Manipal, India</span>
-              </div>
-              <p class="text-sm text-slate-300 leading-relaxed">
-                Won 1st place in the world’s largest hackathon series, architecting high-velocity full-stack software and prototype under intensive hackathon conditions.
-              </p>
+        <div class="py-5 flex flex-col sm:flex-row sm:items-baseline justify-between gap-2">
+          <div>
+            <div class="text-base font-semibold text-white">
+              <span class="text-white font-bold">AngelHack Manipal</span> — Winner
             </div>
-            <div class="pt-4 border-t border-white/10 flex items-center gap-2 text-xs font-mono text-emerald-400">
-              <i data-lucide="check-circle" class="w-4 h-4"></i>
-              <span>1st Place Champion</span>
+            <div class="text-sm text-[#86868b] mt-1">
+              1st place at AngelHack hackathon.
             </div>
+          </div>
+          <div class="text-xs text-[#86868b] shrink-0 font-mono">
+            2017
           </div>
         </div>
 
       </div>
     </section>
 
-    <!-- PROFESSIONAL JOURNEY / EXPERIENCE -->
-    <section id="experience" class="space-y-8">
-      <div>
-        <div class="inline-flex items-center gap-2 text-xs font-mono text-cyan-400 uppercase tracking-widest">
-          <i data-lucide="briefcase" class="w-4 h-4"></i>
-          Career Track Record
+    <!-- EXPERIENCE -->
+    <section id="experience" class="space-y-6">
+      <h2 class="text-xs font-semibold uppercase tracking-wider text-[#86868b]">
+        Experience
+      </h2>
+
+      <div class="space-y-8">
+        
+        <!-- Stealth -->
+        <div class="space-y-2">
+          <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+            <div class="text-base font-semibold text-white">
+              Founder &middot; <span class="text-white font-semibold">Stealth Startup</span>
+            </div>
+            <div class="text-xs text-[#86868b] font-mono">
+              Jun 2025 – Present
+            </div>
+          </div>
+          <div class="text-sm text-[#86868b] leading-relaxed">
+            Building in gaming.
+          </div>
         </div>
-        <h2 class="text-3xl sm:text-4xl font-extrabold font-display text-white mt-1">Experience & Ventures</h2>
+
+        <!-- Bain & Company -->
+        <div class="space-y-2">
+          <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+            <div class="text-base font-semibold text-white">
+              Senior Software Engineer &middot; <span class="text-white font-bold">Bain & Company</span>
+            </div>
+            <div class="text-xs text-[#86868b] font-mono">
+              Jul 2024 – Dec 2024
+            </div>
+          </div>
+          <div class="text-sm text-[#86868b] leading-relaxed">
+            Enterprise software engineering, distributed cloud systems, and platform infrastructure.
+          </div>
+        </div>
+
+        <!-- Quara Holding -->
+        <div class="space-y-2">
+          <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+            <div class="text-base font-semibold text-white">
+              Senior Data Scientist / Data Scientist (AI/ML) &middot; <span class="text-white font-semibold">Quara Holding</span>
+            </div>
+            <div class="text-xs text-[#86868b] font-mono">
+              Aug 2023 – Jun 2024
+            </div>
+          </div>
+          <div class="text-sm text-[#86868b] leading-relaxed">
+            Machine learning modeling, applied foundation models, and predictive analytics.
+          </div>
+        </div>
+
+        <!-- Pegasystems -->
+        <div class="space-y-2">
+          <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+            <div class="text-base font-semibold text-white">
+              Data Scientist & Associate Data Scientist (NLP) &middot; <span class="text-white font-bold">Pegasystems</span>
+            </div>
+            <div class="text-xs text-[#86868b] font-mono">
+              Apr 2020 – Feb 2023
+            </div>
+          </div>
+          <div class="text-sm text-[#86868b] leading-relaxed">
+            Core NLP algorithms, transformer text classification, entity extraction, and sentiment systems for enterprise customer platforms.
+          </div>
+        </div>
+
+        <!-- Alexander Computing -->
+        <div class="space-y-2">
+          <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+            <div class="text-base font-semibold text-white">
+              Founder &middot; <span class="text-white font-semibold">Alexander Computing Private Limited</span>
+            </div>
+            <div class="text-xs text-[#86868b] font-mono">
+              Feb 2017 – Jan 2020
+            </div>
+          </div>
+          <div class="text-sm text-[#86868b] leading-relaxed">
+            Software systems and specialized computing solutions.
+          </div>
+        </div>
+
       </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="space-y-6">
+      <h2 class="text-xs font-semibold uppercase tracking-wider text-[#86868b]">
+        Education
+      </h2>
 
       <div class="space-y-6">
-
-        <!-- 1. Stealth Startup (Founder) -->
-        <div class="relative rounded-2xl bg-gradient-to-r from-emerald-950/40 via-slate-900/60 to-slate-900/40 border border-emerald-500/30 p-6 sm:p-8 hover:border-emerald-400/50 transition">
-          <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
-            <div class="space-y-2">
-              <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded bg-emerald-500/20 text-emerald-400 text-xs font-mono font-semibold">
-                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                ACTIVE VENTURE
-              </div>
-              <h3 class="text-2xl font-bold font-display text-white">Founder</h3>
-              <p class="text-emerald-400 font-medium">Stealth Startup &middot; Building in Gaming x AI</p>
-            </div>
-            <div class="text-left sm:text-right font-mono text-xs text-slate-400">
-              <div class="text-white font-semibold">Jun 2025 &ndash; Present</div>
-              <div>Bengaluru, Karnataka, India</div>
-            </div>
-          </div>
-          <div class="mt-4 pt-4 border-t border-white/10 space-y-3 text-slate-300 text-sm leading-relaxed">
-            <p>
-              Directing technical roadmap and product architecture for an unannounced stealth venture creating AI-driven gameplay mechanics, autonomous world agents, and high-performance interactive experiences.
-            </p>
-            <div class="flex flex-wrap gap-2 pt-2">
-              <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-xs font-mono text-slate-300">Generative Game AI</span>
-              <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-xs font-mono text-slate-300">Autonomous Agents</span>
-              <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-xs font-mono text-slate-300">Distributed Architecture</span>
-              <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-xs font-mono text-slate-300">C++ / Python</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- 2. Bain & Company -->
-        <div class="relative rounded-2xl bg-[#0c1017] border border-white/10 p-6 sm:p-8 hover:border-red-500/30 transition">
-          <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
-            <div class="space-y-1">
-              <div class="flex items-center gap-2">
-                <span class="px-2 py-0.5 rounded bg-red-500/10 text-red-400 border border-red-500/20 text-[10px] font-mono uppercase font-bold tracking-wider">Tier-1 Management Consulting</span>
-              </div>
-              <h3 class="text-2xl font-bold font-display text-white">Senior Software Engineer</h3>
-              <p class="text-red-400 font-semibold font-display">Bain & Company &middot; Full-time</p>
-            </div>
-            <div class="text-left sm:text-right font-mono text-xs text-slate-400">
-              <div class="text-white font-semibold">Jul 2024 &ndash; Dec 2024</div>
-              <div>Bengaluru, Karnataka, India &middot; On-site</div>
-            </div>
-          </div>
-          <div class="mt-4 pt-4 border-t border-white/5 space-y-2 text-slate-300 text-sm leading-relaxed">
-            <p>
-              Engineered robust enterprise applications, high-throughput cloud services, and strategic digital platforms supporting mission-critical consulting engagements and global enterprise clients.
-            </p>
-            <div class="flex flex-wrap gap-2 pt-2">
-              <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-xs font-mono text-slate-300">Distributed Systems</span>
-              <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-xs font-mono text-slate-300">Enterprise SWE</span>
-              <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-xs font-mono text-slate-300">Cloud Architecture</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- 3. Quara Holding -->
-        <div class="relative rounded-2xl bg-[#0c1017] border border-white/10 p-6 sm:p-8 hover:border-cyan-500/30 transition">
-          <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
-            <div class="space-y-1">
-              <h3 class="text-2xl font-bold font-display text-white">Quara Holding</h3>
-              <p class="text-cyan-400 font-medium">Senior Data Scientist &middot; AI/ML &nbsp;|&nbsp; Data Scientist</p>
-            </div>
-            <div class="text-left sm:text-right font-mono text-xs text-slate-400">
-              <div class="text-white font-semibold">Aug 2023 &ndash; Jun 2024 &middot; 11 mos</div>
-              <div>Bengaluru, India &middot; Remote</div>
-            </div>
-          </div>
-          <div class="mt-4 pt-4 border-t border-white/5 space-y-3 text-slate-300 text-sm leading-relaxed">
-            <ul class="space-y-2 list-disc list-inside text-slate-300">
-              <li><strong class="text-white">Senior Data Scientist - AI/ML (Apr 2024 - Jun 2024):</strong> Spearheaded applied AI pipelines, foundation model adaptation, and machine learning infrastructure.</li>
-              <li><strong class="text-white">Data Scientist - AI/ML (Aug 2023 - Mar 2024):</strong> Developed predictive systems, statistical modeling, and automated decision-making engines.</li>
-            </ul>
-            <div class="flex flex-wrap gap-2 pt-2">
-              <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-xs font-mono text-slate-300">PyTorch</span>
-              <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-xs font-mono text-slate-300">Foundation Models</span>
-              <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-xs font-mono text-slate-300">Predictive Modeling</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- 4. Pegasystems -->
-        <div class="relative rounded-2xl bg-[#0c1017] border border-white/10 p-6 sm:p-8 hover:border-indigo-500/30 transition">
-          <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
-            <div class="space-y-1">
-              <h3 class="text-2xl font-bold font-display text-white">Pegasystems</h3>
-              <p class="text-indigo-400 font-medium">Data Scientist - NLP &nbsp;|&nbsp; Associate Data Scientist - NLP</p>
-            </div>
-            <div class="text-left sm:text-right font-mono text-xs text-slate-400">
-              <div class="text-white font-semibold">Apr 2020 &ndash; Feb 2023 &middot; 2 yrs 11 mos</div>
-              <div>Bengaluru, Karnataka, India</div>
-            </div>
-          </div>
-          <div class="mt-4 pt-4 border-t border-white/5 space-y-3 text-slate-300 text-sm leading-relaxed">
-            <p>
-              Developed production-grade Natural Language Processing (NLP) models, text classification, entity extraction, and sentiment analysis powering Pegasystems' world-class low-code CRM & workflow automation suite.
-            </p>
-            <div class="flex flex-wrap gap-2 pt-2">
-              <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-xs font-mono text-slate-300">Transformer Architectures</span>
-              <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-xs font-mono text-slate-300">NLP Pipelines</span>
-              <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-xs font-mono text-slate-300">TensorFlow & PyTorch</span>
-              <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-xs font-mono text-slate-300">Enterprise AI</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- 5. Alexander Computing -->
-        <div class="relative rounded-2xl bg-[#0c1017] border border-white/10 p-6 sm:p-8 hover:border-slate-500/30 transition">
-          <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
-            <div class="space-y-1">
-              <h3 class="text-2xl font-bold font-display text-white">Alexander Computing Private Limited</h3>
-              <p class="text-slate-400 font-medium">Founder &middot; Part-time Venture</p>
-            </div>
-            <div class="text-left sm:text-right font-mono text-xs text-slate-400">
-              <div class="text-white font-semibold">Feb 2017 &ndash; Jan 2020 &middot; 3 yrs</div>
-              <div>Bengaluru, Karnataka, India</div>
-            </div>
-          </div>
-          <div class="mt-4 pt-4 border-t border-white/5 text-slate-300 text-sm leading-relaxed">
-            <p>
-              Early entrepreneurial initiative focused on computing hardware optimization, specialized algorithms, and applied software engineering solutions.
-            </p>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ACADEMIC PEDIGREE & RESEARCH -->
-    <section id="education" class="space-y-8">
-      <div>
-        <div class="inline-flex items-center gap-2 text-xs font-mono text-purple-400 uppercase tracking-widest">
-          <i data-lucide="graduation-cap" class="w-4 h-4"></i>
-          Academic Foundation
-        </div>
-        <h2 class="text-3xl sm:text-4xl font-extrabold font-display text-white mt-1">Education & Credentials</h2>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-
-        <!-- IIT Jammu -->
-        <div class="relative rounded-2xl p-[1px] bg-gradient-to-br from-orange-500/30 via-white/5 to-white/5">
-          <div class="rounded-2xl bg-[#0c1017] p-7 h-full flex flex-col justify-between space-y-5">
-            <div class="space-y-3">
-              <div class="flex items-center justify-between">
-                <span class="px-2.5 py-1 rounded bg-orange-500/10 text-orange-400 border border-orange-500/20 text-xs font-mono font-bold">IIT (Indian Institute of Technology)</span>
-                <span class="text-xs font-mono text-slate-400">Jan 2024 &ndash; Mar 2026</span>
-              </div>
-              <h3 class="text-2xl font-bold font-display text-white">Indian Institute of Technology Jammu</h3>
-              <p class="text-slate-300 font-medium text-sm">
-                Master of Technology &ndash; MTech (Ex), Artificial Intelligence & Machine Learning
-              </p>
-              <p class="text-xs text-slate-400 leading-relaxed">
-                Rigorous post-graduate coursework & advanced research in deep learning, reinforcement learning, scalable neural architectures, and optimization mathematics.
-              </p>
-            </div>
-            <div class="pt-4 border-t border-white/10 flex items-center gap-2 text-xs font-mono text-orange-400">
-              <i data-lucide="check" class="w-4 h-4"></i>
-              <span>Premier Institute of National Importance</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Manipal -->
-        <div class="relative rounded-2xl p-[1px] bg-gradient-to-br from-blue-500/30 via-white/5 to-white/5">
-          <div class="rounded-2xl bg-[#0c1017] p-7 h-full flex flex-col justify-between space-y-5">
-            <div class="space-y-3">
-              <div class="flex items-center justify-between">
-                <span class="px-2.5 py-1 rounded bg-blue-500/10 text-blue-400 border border-blue-500/20 text-xs font-mono font-bold">MIT Manipal</span>
-                <span class="text-xs font-mono text-slate-400">Jul 2015 &ndash; Jan 2020</span>
-              </div>
-              <h3 class="text-2xl font-bold font-display text-white">Manipal Institute of Technology</h3>
-              <p class="text-slate-300 font-medium text-sm">
-                Bachelor of Technology &ndash; BTech, Computer and Communication Engineering
-              </p>
-              <p class="text-xs text-slate-400 leading-relaxed">
-                Foundations in computer systems, algorithms, distributed networks, cryptography, and low-level software engineering.
-              </p>
-            </div>
-            <div class="pt-4 border-t border-white/10 flex items-center gap-2 text-xs font-mono text-blue-400">
-              <i data-lucide="check" class="w-4 h-4"></i>
-              <span>Top Private Engineering University</span>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- RESEARCH & LLM SPECIALIZATION -->
-    <section id="research" class="space-y-8">
-      <div>
-        <div class="inline-flex items-center gap-2 text-xs font-mono text-emerald-400 uppercase tracking-widest">
-          <i data-lucide="microscope" class="w-4 h-4"></i>
-          Frontier AI & Research
-        </div>
-        <h2 class="text-3xl sm:text-4xl font-extrabold font-display text-white mt-1">Publications & Specialized Certifications</h2>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
-
-        <!-- Research Publication -->
-        <div class="md:col-span-6 rounded-2xl bg-[#0c1017] border border-white/10 p-7 space-y-4 hover:border-emerald-500/30 transition">
-          <div class="w-10 h-10 rounded-lg bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center">
-            <i data-lucide="book-open" class="w-5 h-5 text-emerald-400"></i>
-          </div>
-          <span class="text-xs font-mono text-emerald-400 font-semibold uppercase tracking-wider">Peer-Reviewed Publication</span>
-          <h3 class="text-lg font-bold font-display text-white">
-            Symmetric key end to end cryptosystem using plateaued functions and Hadamard matrix
-          </h3>
-          <p class="text-xs font-mono text-slate-400">
-            Published in <strong class="text-slate-200">Jangjeon Mathematical Society</strong> &middot; Feb 4, 2020
-          </p>
-          <p class="text-sm text-slate-300 leading-relaxed">
-            Mathematical cryptography research applying plateaued Boolean functions and Hadamard matrices to develop cryptographically secure end-to-end symmetric encryption pipelines.
-          </p>
-          <div class="pt-2">
-            <span class="inline-flex items-center gap-1.5 text-xs font-mono text-emerald-400">
-              <i data-lucide="file-check-2" class="w-4 h-4"></i>
-              Cryptography &bull; Discrete Mathematics &bull; Security
-            </span>
-          </div>
-        </div>
-
-        <!-- DeepLearning.AI Certifications -->
-        <div class="md:col-span-6 rounded-2xl bg-[#0c1017] border border-white/10 p-7 space-y-5 hover:border-violet-500/30 transition">
-          <div class="w-10 h-10 rounded-lg bg-violet-500/10 border border-violet-500/20 flex items-center justify-center">
-            <i data-lucide="cpu" class="w-5 h-5 text-violet-400"></i>
-          </div>
-          <div>
-            <span class="text-xs font-mono text-violet-400 font-semibold uppercase tracking-wider">DeepLearning.AI &middot; Andrew Ng</span>
-            <h3 class="text-xl font-bold font-display text-white mt-1">Advanced LLM Engineering Specializations</h3>
-          </div>
-
-          <div class="space-y-3.5">
-            <!-- Cert 1 -->
-            <div class="p-3 rounded-xl bg-white/[0.03] border border-white/5 space-y-1">
-              <div class="flex items-center justify-between">
-                <span class="text-sm font-bold text-white">Post-training of LLMs</span>
-                <span class="text-[11px] font-mono text-emerald-400">Nov 2026</span>
-              </div>
-              <p class="text-xs text-slate-400">Supervised fine-tuning (SFT), RLHF, DPO, and alignment pipelines for modern frontier language models.</p>
-              <div class="text-[10px] font-mono text-slate-400 truncate pt-1">
-                Credential: <code class="text-slate-300">4ce638d5-d8d8-47d6-b95d-4d730c557fdd</code>
-              </div>
-            </div>
-
-            <!-- Cert 2 -->
-            <div class="p-3 rounded-xl bg-white/[0.03] border border-white/5 space-y-1">
-              <div class="flex items-center justify-between">
-                <span class="text-sm font-bold text-white">Pretraining LLMs</span>
-                <span class="text-[11px] font-mono text-emerald-400">Nov 2026</span>
-              </div>
-              <p class="text-xs text-slate-400">Data curation, tokenization architectures, large-scale distributed training, compute-optimal scaling laws.</p>
-              <div class="text-[10px] font-mono text-slate-400 truncate pt-1">
-                Credential: <code class="text-slate-300">8d93a827-1652-4df7-a4b6-e55c3eeb8670</code>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- CORE TECHNICAL ARSENAL -->
-    <section id="skills" class="space-y-6">
-      <div class="text-center max-w-xl mx-auto space-y-2">
-        <span class="text-xs font-mono uppercase tracking-widest text-emerald-400">Technical Arsenal</span>
-        <h2 class="text-3xl font-extrabold font-display text-white">Core Competencies & Stack</h2>
-      </div>
-
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         
-        <div class="p-5 rounded-2xl bg-[#0c1017] border border-white/10 space-y-3">
-          <div class="flex items-center gap-2 text-emerald-400 font-bold text-sm font-display">
-            <i data-lucide="brain-circuit" class="w-4 h-4"></i>
-            AI & Foundation Models
+        <div class="space-y-1.5">
+          <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+            <div class="text-base font-semibold text-white">
+              <span class="text-white font-bold">Indian Institute of Technology Jammu</span>
+            </div>
+            <div class="text-xs text-[#86868b] font-mono">
+              Jan 2024 – Mar 2026
+            </div>
           </div>
-          <ul class="text-xs font-mono text-slate-300 space-y-2">
-            <li class="flex items-center gap-1.5"><span class="text-emerald-400">&bull;</span> PyTorch & TensorFlow</li>
-            <li class="flex items-center gap-1.5"><span class="text-emerald-400">&bull;</span> LLM Pretraining & Post-training</li>
-            <li class="flex items-center gap-1.5"><span class="text-emerald-400">&bull;</span> RLHF / DPO / Alignment</li>
-            <li class="flex items-center gap-1.5"><span class="text-emerald-400">&bull;</span> NLP & Transformers</li>
-          </ul>
+          <div class="text-sm text-[#86868b]">
+            Master of Technology — MTech (Ex), Artificial Intelligence & Machine Learning
+          </div>
         </div>
 
-        <div class="p-5 rounded-2xl bg-[#0c1017] border border-white/10 space-y-3">
-          <div class="flex items-center gap-2 text-cyan-400 font-bold text-sm font-display">
-            <i data-lucide="gamepad-2" class="w-4 h-4"></i>
-            Gaming & Interactive Tech
+        <div class="space-y-1.5">
+          <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+            <div class="text-base font-semibold text-white">
+              <span class="text-white font-bold">Manipal Institute of Technology</span>
+            </div>
+            <div class="text-xs text-[#86868b] font-mono">
+              Jul 2015 – Jan 2020
+            </div>
           </div>
-          <ul class="text-xs font-mono text-slate-300 space-y-2">
-            <li class="flex items-center gap-1.5"><span class="text-cyan-400">&bull;</span> Game AI & Autonomous Agents</li>
-            <li class="flex items-center gap-1.5"><span class="text-cyan-400">&bull;</span> Gameplay Systems Architecture</li>
-            <li class="flex items-center gap-1.5"><span class="text-cyan-400">&bull;</span> High-Throughput Physics/Logic</li>
-            <li class="flex items-center gap-1.5"><span class="text-cyan-400">&bull;</span> Real-time Simulation Engines</li>
-          </ul>
-        </div>
-
-        <div class="p-5 rounded-2xl bg-[#0c1017] border border-white/10 space-y-3">
-          <div class="flex items-center gap-2 text-violet-400 font-bold text-sm font-display">
-            <i data-lucide="layers" class="w-4 h-4"></i>
-            Systems & Engineering
+          <div class="text-sm text-[#86868b]">
+            Bachelor of Technology — BTech, Computer and Communication Engineering
           </div>
-          <ul class="text-xs font-mono text-slate-300 space-y-2">
-            <li class="flex items-center gap-1.5"><span class="text-violet-400">&bull;</span> Distributed Systems Design</li>
-            <li class="flex items-center gap-1.5"><span class="text-violet-400">&bull;</span> Low-Latency Microservices</li>
-            <li class="flex items-center gap-1.5"><span class="text-violet-400">&bull;</span> Enterprise Cloud Platforms</li>
-            <li class="flex items-center gap-1.5"><span class="text-violet-400">&bull;</span> Scalable Python / C++ / Go</li>
-          </ul>
-        </div>
-
-        <div class="p-5 rounded-2xl bg-[#0c1017] border border-white/10 space-y-3">
-          <div class="flex items-center gap-2 text-amber-400 font-bold text-sm font-display">
-            <i data-lucide="binary" class="w-4 h-4"></i>
-            Mathematics & Research
-          </div>
-          <ul class="text-xs font-mono text-slate-300 space-y-2">
-            <li class="flex items-center gap-1.5"><span class="text-amber-400">&bull;</span> Symmetric Cryptography</li>
-            <li class="flex items-center gap-1.5"><span class="text-amber-400">&bull;</span> Plateaued Boolean Functions</li>
-            <li class="flex items-center gap-1.5"><span class="text-amber-400">&bull;</span> Hadamard Matrices</li>
-            <li class="flex items-center gap-1.5"><span class="text-amber-400">&bull;</span> Optimization & Numerical Linear Alg</li>
-          </ul>
         </div>
 
       </div>
     </section>
 
-    <!-- CALL TO ACTION / CONNECT SECTION -->
-    <section id="contact" class="relative rounded-3xl p-[1px] bg-gradient-to-r from-emerald-500/40 via-cyan-500/40 to-indigo-500/40 shadow-2xl">
-      <div class="rounded-3xl bg-[#0b0e14] p-8 sm:p-14 text-center space-y-8 backdrop-blur-2xl">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-mono text-slate-300">
-          <i data-lucide="handshake" class="w-4 h-4 text-emerald-400"></i>
-          <span>Let's Build Together</span>
-        </div>
+    <!-- RESEARCH & CERTIFICATIONS -->
+    <section class="space-y-6">
+      <h2 class="text-xs font-semibold uppercase tracking-wider text-[#86868b]">
+        Research & Certifications
+      </h2>
+
+      <div class="space-y-6">
         
-        <div class="max-w-2xl mx-auto space-y-3">
-          <h2 class="text-3xl sm:text-5xl font-extrabold font-display text-white">
-            Looking for high-impact SWE & AI collaborators.
-          </h2>
-          <p class="text-slate-400 text-base sm:text-lg">
-            Whether you are building in gaming, frontier AI research, or high-performance engineering — let's connect.
-          </p>
+        <!-- Publication -->
+        <div class="space-y-1.5">
+          <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+            <div class="text-base font-semibold text-white">
+              Symmetric key end to end cryptosystem using plateaued functions and Hadamard matrix
+            </div>
+            <div class="text-xs text-[#86868b] font-mono">
+              Feb 2020
+            </div>
+          </div>
+          <div class="text-sm text-[#86868b]">
+            Published in <span class="text-white">Jangjeon Mathematical Society</span>. Cryptographic pipeline using plateaued Boolean functions and Hadamard matrices.
+          </div>
         </div>
 
-        <!-- Action Links -->
-        <div class="flex flex-wrap items-center justify-center gap-4 pt-2">
-          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-sm flex items-center gap-2.5 transition shadow-lg shadow-blue-600/20">
-            <i data-lucide="linkedin" class="w-4 h-4"></i>
-            Connect on LinkedIn
-          </a>
-          <button onclick="copyEmail('mitra.abhishek@example.com')" class="px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/15 text-white font-semibold text-sm border border-white/10 flex items-center gap-2.5 transition">
-            <i data-lucide="copy" class="w-4 h-4 text-emerald-400"></i>
-            Copy Contact Email
-          </button>
+        <!-- Certifications -->
+        <div class="space-y-1.5">
+          <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+            <div class="text-base font-semibold text-white">
+              <span class="text-white font-bold">DeepLearning.AI</span> — LLM Specializations
+            </div>
+            <div class="text-xs text-[#86868b] font-mono">
+              Nov 2026
+            </div>
+          </div>
+          <div class="text-sm text-[#86868b]">
+            Pretraining LLMs &middot; Post-training of LLMs (SFT, RLHF, DPO, alignment).
+          </div>
         </div>
 
-        <div class="pt-6 border-t border-white/5 flex flex-wrap items-center justify-center gap-6 text-xs font-mono text-slate-400">
-          <span>&bull; Bengaluru, Karnataka, India</span>
-          <span>&bull; 500+ Connections</span>
-          <span>&bull; Available for Advisory & Technical Partnerships</span>
-        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="border-t border-[#2c2c2e] pt-12 space-y-6">
+      <div class="space-y-2">
+        <h2 class="text-2xl font-bold tracking-tight text-white">Get in touch</h2>
+        <p class="text-sm text-[#86868b]">
+          Available for SWE connections, gaming collaborations, and technical discussions.
+        </p>
+      </div>
+
+      <div class="flex flex-wrap gap-4 text-sm">
+        <a href="mailto:abhishek@havengg.com" class="px-4 py-2.5 rounded-full bg-white text-black font-semibold hover:bg-[#f5f5f7] transition">
+          abhishek@havengg.com
+        </a>
+        <a href="https://www.linkedin.com/in/abhishek-mitra-966006194/" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-full bg-[#161617] hover:bg-[#1d1d1f] border border-[#2c2c2e] text-white transition">
+          LinkedIn
+        </a>
+        <a href="https://x.com/blingmitra" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-full bg-[#161617] hover:bg-[#1d1d1f] border border-[#2c2c2e] text-white transition">
+          X / Twitter
+        </a>
+        <a href="https://github.com/abhishmitra" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-full bg-[#161617] hover:bg-[#1d1d1f] border border-[#2c2c2e] text-white transition">
+          GitHub
+        </a>
+        <a href="https://instagram.com/abhishmitra" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-full bg-[#161617] hover:bg-[#1d1d1f] border border-[#2c2c2e] text-white transition">
+          Instagram
+        </a>
       </div>
     </section>
 
   </main>
 
-  <!-- Footer -->
-  <footer class="border-t border-white/5 py-8 text-center text-xs font-mono text-slate-400">
-    <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+  <footer class="border-t border-[#2c2c2e] py-8 text-xs text-[#86868b]">
+    <div class="max-w-4xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
       <div>
-        &copy; <span id="year"></span> Abhishek Mitra &middot; Built for GitHub Pages
+        &copy; <span id="year"></span> Abhishek Mitra
       </div>
-      <div class="flex items-center gap-4">
-        <a href="#achievements" class="hover:text-emerald-400 transition">Accolades</a>
-        <a href="#experience" class="hover:text-emerald-400 transition">Experience</a>
-        <a href="#education" class="hover:text-emerald-400 transition">Education</a>
-        <a href="https://linkedin.com" target="_blank" class="hover:text-emerald-400 transition">LinkedIn</a>
+      <div class="flex items-center gap-6">
+        <a href="mailto:abhishek@havengg.com" class="hover:text-white transition">Email</a>
+        <a href="https://www.linkedin.com/in/abhishek-mitra-966006194/" target="_blank" class="hover:text-white transition">LinkedIn</a>
+        <a href="https://x.com/blingmitra" target="_blank" class="hover:text-white transition">X</a>
+        <a href="https://github.com/abhishmitra" target="_blank" class="hover:text-white transition">GitHub</a>
       </div>
     </div>
   </footer>

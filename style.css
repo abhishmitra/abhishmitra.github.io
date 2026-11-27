@@ -1,55 +1,39 @@
-/* Custom styling & animations for Abhishek Mitra's Portfolio */
+/* Apple-inspired Minimalist Styling */
 
-/* Smooth scrolling */
+* {
+  box-sizing: border-box;
+  font-style: normal !important; /* Strictly avoid italics */
+}
+
 html {
   scroll-behavior: smooth;
+  background-color: #000000;
+  color: #f5f5f7;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
-/* Subtle background noise overlay */
-.noise-overlay {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  opacity: 0.03;
-  pointer-events: none;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", Inter, "Helvetica Neue", sans-serif;
+  letter-spacing: -0.01em;
 }
 
-/* Custom scrollbar */
+/* Subtle Apple scrollbar */
 ::-webkit-scrollbar {
-  width: 8px;
+  width: 6px;
 }
 ::-webkit-scrollbar-track {
-  background: #07090e;
+  background: #000000;
 }
 ::-webkit-scrollbar-thumb {
-  background: #1e293b;
-  border-radius: 4px;
+  background: #2c2c2e;
+  border-radius: 3px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #334155;
+  background: #3a3a3c;
 }
 
-/* Glowing text highlight */
-.text-glow {
-  text-shadow: 0 0 20px rgba(16, 185, 129, 0.4);
-}
-
-/* Card hover scaling and transitions */
-.hover-lift {
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
-}
-.hover-lift:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 12px 24px -10px rgba(0, 0, 0, 0.5);
-}
-
-/* Subtle glass border highlight */
-.glass-panel {
-  background: rgba(12, 16, 23, 0.7);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+/* No italics rule enforcement */
+em, i, cite, address, dfn, var {
+  font-style: normal;
 }
