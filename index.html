@@ -42,13 +42,35 @@
 
   <link rel="stylesheet" href="style.css" />
 </head>
-<body class="bg-black text-[#f5f5f7] font-sans antialiased selection:bg-[#2c2c2e] selection:text-white min-h-screen">
+<body class="bg-black text-[#f5f5f7] font-sans antialiased selection:bg-[#2c2c2e] selection:text-white min-h-screen relative overflow-x-hidden">
+
+  <!-- Ambient Minimalist Handshake Background Watermark (No background, subtle vector linework) -->
+  <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden flex items-center justify-end pr-0 sm:pr-12 lg:pr-24">
+    <div class="w-[380px] h-[380px] sm:w-[560px] sm:h-[560px] lg:w-[680px] lg:h-[680px] text-white/[0.035] select-none transform -rotate-12 translate-x-12 sm:translate-x-0">
+      <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" class="w-full h-full">
+        <!-- Left Sleeve -->
+        <path d="M 8 38 L 26 22 L 36 34 L 18 50 Z" />
+        <!-- Right Sleeve -->
+        <path d="M 92 38 L 74 22 L 64 34 L 82 50 Z" />
+        <!-- Top Thumbs Clasp -->
+        <path d="M 26 22 L 39 31 C 45 35, 55 35, 61 31 L 74 22" />
+        <!-- Fingers Interlocking -->
+        <path d="M 36 34 L 44 42 C 48 46, 52 46, 56 42 L 64 34" />
+        <path d="M 31 41 L 41 50 C 46 55, 54 55, 59 50 L 69 41" />
+        <path d="M 26 48 L 38 59 C 44 64, 56 64, 62 59 L 74 48" />
+        <path d="M 21 55 L 35 68 C 42 74, 58 74, 65 68 L 79 55" />
+      </svg>
+    </div>
+  </div>
 
   <!-- Minimal Apple-style Nav -->
   <header class="sticky top-0 z-50 backdrop-blur-md bg-black/70 border-b border-[#2c2c2e]/60">
     <div class="max-w-4xl mx-auto px-6 h-14 flex items-center justify-between">
-      <a href="#" class="text-sm font-semibold tracking-tight text-white hover:text-white/80 transition">
-        Abhishek Mitra
+      <a href="#" class="text-sm font-semibold tracking-tight text-white hover:text-white/80 transition flex items-center gap-2.5 group">
+        <span class="w-5 h-5 text-white/90 group-hover:text-white transition flex items-center justify-center">
+          <i data-lucide="handshake" class="w-4 h-4"></i>
+        </span>
+        <span>Abhishek Mitra</span>
       </a>
 
       <nav class="flex items-center gap-6 text-xs text-[#86868b]">
@@ -61,10 +83,17 @@
     </div>
   </header>
 
-  <main class="max-w-4xl mx-auto px-6 pt-16 pb-24 space-y-24">
+  <main class="relative z-10 max-w-4xl mx-auto px-6 pt-16 pb-24 space-y-24">
 
     <!-- HERO SECTION -->
     <section id="about" class="space-y-8 pt-6">
+      
+      <!-- Minimalist Handshake Logo Mark (No background) -->
+      <div class="inline-flex items-center gap-2.5 px-3 py-1.5 rounded-full bg-[#161617]/80 border border-[#2c2c2e] text-xs text-[#86868b] backdrop-blur-sm">
+        <i data-lucide="handshake" class="w-3.5 h-3.5 text-white"></i>
+        <span>Founder &middot; Open for SWE connects</span>
+      </div>
+
       <div class="space-y-4">
         <h1 class="text-4xl sm:text-6xl font-bold tracking-tight text-white leading-tight">
           Abhishek Mitra
@@ -360,7 +389,10 @@
     <!-- CONTACT -->
     <section id="contact" class="border-t border-[#2c2c2e] pt-12 space-y-6">
       <div class="space-y-2">
-        <h2 class="text-2xl font-bold tracking-tight text-white">Get in touch</h2>
+        <div class="flex items-center gap-2 text-white">
+          <i data-lucide="handshake" class="w-5 h-5"></i>
+          <h2 class="text-2xl font-bold tracking-tight text-white">Get in touch</h2>
+        </div>
         <p class="text-sm text-[#86868b]">
           Available for SWE connections, gaming collaborations, and technical discussions.
         </p>
@@ -389,8 +421,9 @@
 
   <footer class="border-t border-[#2c2c2e] py-8 text-xs text-[#86868b]">
     <div class="max-w-4xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <div>
-        &copy; <span id="year"></span> Abhishek Mitra
+      <div class="flex items-center gap-2">
+        <i data-lucide="handshake" class="w-3.5 h-3.5 text-[#86868b]"></i>
+        <span>&copy; <span id="year"></span> Abhishek Mitra</span>
       </div>
       <div class="flex items-center gap-6">
         <a href="mailto:abhishek@havengg.com" class="hover:text-white transition">Email</a>
