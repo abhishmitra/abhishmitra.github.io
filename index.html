@@ -47,8 +47,9 @@
   <!-- Minimal Apple-style Nav -->
   <header class="sticky top-0 z-50 backdrop-blur-md bg-black/70 border-b border-[#2c2c2e]/60">
     <div class="max-w-4xl mx-auto px-6 h-14 flex items-center justify-between">
-      <a href="#" class="text-sm font-semibold tracking-tight text-white hover:text-white/80 transition">
-        Abhishek Mitra
+      <a href="#" class="text-sm font-semibold tracking-tight text-white hover:text-white/80 transition flex items-center gap-2 group">
+        <i data-lucide="handshake" class="w-4 h-4 text-white"></i>
+        <span>Abhishek Mitra</span>
       </a>
 
       <nav class="flex flex-wrap items-center justify-end gap-x-4 gap-y-1 sm:gap-6 text-xs text-[#86868b]">
@@ -66,6 +67,12 @@
 
     <!-- HERO SECTION -->
     <section id="about" class="space-y-6 pt-6 text-center flex flex-col items-center">
+      
+      <!-- Minimalist Handshake (Medium-big, centered above name) -->
+      <div class="text-white mb-2 flex items-center justify-center">
+        <i data-lucide="handshake" class="w-10 h-10 sm:w-12 sm:h-12 text-white"></i>
+      </div>
+
       <div class="space-y-3">
         <h1 class="text-4xl sm:text-6xl font-bold tracking-tight text-white leading-tight">
           Abhishek Mitra
@@ -524,7 +531,10 @@
     <!-- CONTACT -->
     <section id="contact" class="border-t border-[#2c2c2e] pt-12 space-y-6">
       <div class="space-y-2">
-        <h2 class="text-2xl font-bold tracking-tight text-white">Get in touch</h2>
+        <div class="flex items-center gap-2.5 text-white">
+          <i data-lucide="handshake" class="w-5 h-5 text-white"></i>
+          <h2 class="text-2xl font-bold tracking-tight text-white">Get in touch</h2>
+        </div>
         <p class="text-sm text-[#86868b]">
           Available for SWE connections, gaming collaborations, and technical discussions.
         </p>
@@ -553,8 +563,9 @@
 
   <footer class="border-t border-[#2c2c2e] py-8 text-xs text-[#86868b]">
     <div class="max-w-4xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <div>
-        &copy; <span id="year"></span> Abhishek Mitra
+      <div class="flex items-center gap-2">
+        <i data-lucide="handshake" class="w-3.5 h-3.5 text-[#86868b]"></i>
+        <span>&copy; <span id="year"></span> Abhishek Mitra</span>
       </div>
       <div class="flex items-center gap-6">
         <a href="#" onclick="window.location.href='mai'+'lto:'+'abhishek'+'@'+'havengg.com'; return false;" class="hover:text-white transition">Email</a>
